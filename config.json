@@ -1,0 +1,13 @@
+{
+    "email": {
+        "smtp_server": "smtp.mail.yahoo.com",
+        "smtp_port": 587,
+        "sender_email": "aaaaaaa@yahoo.com",
+        "sender_password": "enter app password",
+        "recipient_email": "bbbbbbbb@yahoo.com"
+    },
+    "monitoring": {
+        "check_interval_minutes": 15,
+        "bart_url": "https://www.bart.gov/schedules/advisories"
+    }
+}

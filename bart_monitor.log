@@ -1,0 +1,58 @@
+2025-12-22 21:09:38,800 - INFO - Checking for BART alerts...
+2025-12-22 21:09:38,800 - INFO - BART monitor started
+2025-12-22 21:09:38,816 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-22 21:09:38,817 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-22 21:09:39,532 - INFO - Found 5 unique alerts
+2025-12-22 21:09:39,532 - INFO - Found 5 alerts on BART website
+2025-12-22 21:09:39,541 - INFO - New alert detected: Planned BART Service Advisories
+2025-12-22 21:09:39,546 - INFO - New alert detected: Planned BART Service Advisories
+2025-12-22 21:09:39,550 - INFO - New alert detected: RSS Feed
+2025-12-22 21:09:39,554 - INFO - New alert detected: Planned Escalator Service Advisories
+2025-12-22 21:09:39,558 - INFO - New alert detected: Planned Escalator Service Advisories
+2025-12-22 21:09:39,561 - INFO - Sending email notification for 5 new alerts
+2025-12-22 21:09:44,391 - INFO - Alert email sent successfully to tjblavakumar@yahoo.com
+2025-12-22 21:09:44,392 - INFO - Email notification sent successfully
+2025-12-22 21:09:52,370 - INFO - 127.0.0.1 - - [22/Dec/2025 21:09:52] "GET / HTTP/1.1" 200 -
+2025-12-22 21:09:52,458 - INFO - 127.0.0.1 - - [22/Dec/2025 21:09:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-22 21:10:27,473 - INFO - 127.0.0.1 - - [22/Dec/2025 21:10:27] "GET / HTTP/1.1" 200 -
+2025-12-22 21:10:30,940 - INFO - 127.0.0.1 - - [22/Dec/2025 21:10:30] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:14:06,806 - INFO - 127.0.0.1 - - [22/Dec/2025 21:14:06] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:15:47,011 - INFO - Checking for BART alerts...
+2025-12-22 21:15:47,011 - INFO - BART monitor started
+2025-12-22 21:15:47,024 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-22 21:15:47,024 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-22 21:15:47,650 - INFO - Found 3 unique alerts (escalator alerts filtered)
+2025-12-22 21:15:47,651 - INFO - Found 3 alerts on BART website
+2025-12-22 21:15:47,668 - INFO - No new alerts to notify about
+2025-12-22 21:15:57,705 - INFO - 127.0.0.1 - - [22/Dec/2025 21:15:57] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:16:02,800 - INFO - 127.0.0.1 - - [22/Dec/2025 21:16:02] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:16:04,557 - INFO - 127.0.0.1 - - [22/Dec/2025 21:16:04] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:16:05,227 - INFO - 127.0.0.1 - - [22/Dec/2025 21:16:05] "GET / HTTP/1.1" 200 -
+2025-12-22 21:19:06,693 - INFO - Checking for BART alerts...
+2025-12-22 21:19:06,694 - INFO - BART monitor started
+2025-12-22 21:19:06,705 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-22 21:19:06,705 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-22 21:19:07,369 - INFO - Found 1 unique alerts (escalator alerts filtered)
+2025-12-22 21:19:07,370 - INFO - Found 1 alerts on BART website
+2025-12-22 21:19:07,381 - INFO - No new alerts to notify about
+2025-12-22 21:19:22,128 - INFO - 127.0.0.1 - - [22/Dec/2025 21:19:22] "GET / HTTP/1.1" 200 -
+2025-12-22 21:19:22,170 - INFO - 127.0.0.1 - - [22/Dec/2025 21:19:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-22 21:19:27,987 - INFO - 127.0.0.1 - - [22/Dec/2025 21:19:27] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:19:45,504 - INFO - 127.0.0.1 - - [22/Dec/2025 21:19:45] "GET / HTTP/1.1" 200 -
+2025-12-22 21:19:56,161 - INFO - 127.0.0.1 - - [22/Dec/2025 21:19:56] "GET / HTTP/1.1" 200 -
+2025-12-22 21:20:07,991 - INFO - 127.0.0.1 - - [22/Dec/2025 21:20:07] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:22:09,454 - INFO - BART monitor stopped
+2025-12-22 21:22:13,609 - INFO - Checking for BART alerts...
+2025-12-22 21:22:13,610 - INFO - BART monitor started
+2025-12-22 21:22:13,622 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-22 21:22:13,626 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-22 21:22:14,263 - INFO - Found 1 unique alerts (escalator alerts filtered)
+2025-12-22 21:22:14,263 - INFO - Found 1 alerts on BART website
+2025-12-22 21:22:14,272 - INFO - No new alerts to notify about
+2025-12-22 21:22:20,075 - INFO - 127.0.0.1 - - [22/Dec/2025 21:22:20] "GET /history HTTP/1.1" 200 -
+2025-12-22 21:22:29,865 - INFO - 127.0.0.1 - - [22/Dec/2025 21:22:29] "GET / HTTP/1.1" 200 -
+2025-12-22 21:23:24,307 - INFO - BART monitor stopped
